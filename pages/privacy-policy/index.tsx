@@ -66,10 +66,6 @@ const PrivacyPolicyPage = () => {
           </li>
           <li>Google Cloud &mdash; our servers, backup storage</li>
           <li>Anthropic &mdash; the optional AI features (see below)</li>
-          <li>
-            Stripe &mdash; the seller of Plus bought on Miuu Note web (see
-            Miuu Note web)
-          </li>
         </ul>
 
         <p>
@@ -173,10 +169,8 @@ const PrivacyPolicyPage = () => {
           <strong>Purchases and Subscriptions</strong>
         </p>
         <p>
-          In the app, payment is handled entirely by the App Store or Google
-          Play. We never see your card details. Plus bought on Miuu Note web is
-          sold by Stripe instead; see &ldquo;Buying Plus on the web&rdquo; under
-          Miuu Note web. We use <strong>RevenueCat</strong> to tell the
+          Payment is handled entirely by the App Store or Google Play. We never
+          see your card details. We use <strong>RevenueCat</strong> to tell the
           app whether a purchase or subscription is active; it receives an
           anonymous app user identifier and the purchase information the store
           provides. Cancelling or refunding a subscription is done through your
@@ -716,47 +710,6 @@ const PrivacyPolicyPage = () => {
           </li>
         </ul>
         <p>
-          <strong>Buying Plus on the web</strong>
-        </p>
-        <p>
-          On Miuu Note web you can start a free trial of Plus or buy it, monthly,
-          yearly or Lifetime, through Stripe Checkout, which opens only while
-          you are signed in. The seller of these purchases is{" "}
-          <strong>Stripe</strong>, through Stripe Managed Payments; your
-          statement shows &ldquo;Link&rdquo;, Stripe&apos;s seller name, rather
-          than Miuu.
-        </p>
-        <ul>
-          <li>
-            Stripe collects your payment details and the contact and billing
-            details it asks for, such as your email address and country, works
-            out and charges the tax, and handles refunds and disputes, under{" "}
-            <a
-              href="https://stripe.com/privacy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Stripe&apos;s Privacy Policy
-            </a>
-            . We never see your card details.
-          </li>
-          <li>
-            The checkout carries an identifier of your Miuu account, so that
-            Plus is added to it. Stripe tells us which plan you bought and
-            whether it is active, with Stripe&apos;s reference for it, and we
-            keep that record with your account, as we do for App Store and
-            Google Play purchases. That is how Plus bought on the web also works
-            in the app on your phones, where it shows as &ldquo;Plus
-            (web)&rdquo;.
-          </li>
-          <li>
-            You manage or cancel a web purchase, and get its receipts, on Miuu
-            Note web, through Stripe&apos;s customer portal, not in the App
-            Store or Google Play.
-          </li>
-        </ul>
-
-        <p>
           <strong>Cookies</strong>
         </p>
         <p>
@@ -1052,7 +1005,7 @@ const PrivacyPolicyPage = () => {
           to review this page regularly. Changes will be posted here and are
           effective immediately.
         </p>
-        <p>Effective Date: November 22, 2026</p>
+        <p>Effective Date: December 27, 2026</p>
 
         <p>
           <strong>Contact Us</strong>
